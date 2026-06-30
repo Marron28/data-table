@@ -1,0 +1,54 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.table-responsive {
+    background-color: #fff;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.table td.text-wrap-cell {
+    white-space: normal;
+    min-width: 140px;
+    max-width: 220px;
+}
+
+.btn-action {
+    min-width: 70px;
+}
+
+.search-bar {
+    max-width: 320px;
+}
+
+.search-bar .form-control {
+    border-radius: 8px;
+    padding: 0.5rem 0.875rem;
+    border: 1px solid #dee2e6;
+    background-color: #fff;
+}
+
+.search-bar .form-control:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+#alertContainer .alert {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
